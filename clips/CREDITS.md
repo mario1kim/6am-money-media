@@ -38,3 +38,5 @@ Clips downloaded from Pexels (https://www.pexels.com/license/). Source pages:
 - 2026-11-26 08시 기업: Pexels videos 18743334, 3945008, 7947488, 7578623, 6590463 (Pexels License)
 - 2026-11-26 10시 AI: Pexels videos 8774518, 4496268, 7882634, 5168120, 7872719 (Pexels License)
 - 2026-12-01 15시 금융: Pexels videos 35332817, 7688135, 8478746, 5981287 (Pexels License)
+- 2026-12-01 AI: Pexels videos 38161391, 37921008, 6994417, 6169986 (Pexels License)
+- 2026-12-01 21시 부동산: Pexels videos 32086385, 8926988, 9057559, 40545573 (Pexels License)
