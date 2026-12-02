@@ -51,3 +51,4 @@ Clips downloaded from Pexels (https://www.pexels.com/license/). Source pages:
 - 12/02 23시: Pexels 38168755, 38471111, 38569995, 38656963 (Pexels License, 무료)
 - 12/03 00:30: Pexels 40210717, 40718738, 40806775 (Pexels License, 무료)
 - 12/03 06시: Pexels 35550995, 13801277, 35497914, 3304592 (Pexels License, 무료)
+- 12/03 08시: Pexels 34398523, 11765182, 8134311, 12114692 (Pexels License, 무료)
