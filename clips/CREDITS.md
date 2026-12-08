@@ -100,3 +100,7 @@ Clips downloaded from Pexels (https://www.pexels.com/license/). Source pages:
 - 2026-12-09 · Pexels video 30037621 · https://www.pexels.com/video/30037621/ · Pexels License
 - 2026-12-09 · Pexels video 5868771 · https://www.pexels.com/video/5868771/ · Pexels License
 - 2026-12-09 · Pexels video 4467019 · https://www.pexels.com/video/4467019/ · Pexels License
+- Pexels video 41511132 (Pexels License) — 2026-12-09 extra08
+- Pexels video 32386590 (Pexels License) — 2026-12-09 extra08
+- Pexels video 40142790 (Pexels License) — 2026-12-09 extra08
+- Pexels video 855859 (Pexels License) — 2026-12-09 extra08
