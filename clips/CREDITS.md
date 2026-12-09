@@ -123,3 +123,7 @@ Clips downloaded from Pexels (https://www.pexels.com/license/). Source pages:
 - Pexels video 7082895 (Pexels License) — 2026-12-09 ai(18)
 - Pexels video 38586213 (Pexels License) — 2026-12-09 ai(18)
 - Pexels video 38698437 (Pexels License) — 2026-12-09 ai(18)
+- Pexels video 8369987 (Pexels License) — 2026-12-09 extra21
+- Pexels video 8369910 (Pexels License) — 2026-12-09 extra21
+- Pexels video 38905687 (Pexels License) — 2026-12-09 extra21
+- Pexels video 8370142 (Pexels License) — 2026-12-09 extra21
