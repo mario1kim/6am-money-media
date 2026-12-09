@@ -104,3 +104,7 @@ Clips downloaded from Pexels (https://www.pexels.com/license/). Source pages:
 - Pexels video 32386590 (Pexels License) — 2026-12-09 extra08
 - Pexels video 40142790 (Pexels License) — 2026-12-09 extra08
 - Pexels video 855859 (Pexels License) — 2026-12-09 extra08
+- Pexels video 7578842 (Pexels License) — 2026-12-09 extra09
+- Pexels video 8320980 (Pexels License) — 2026-12-09 extra09
+- Pexels video 9789997 (Pexels License) — 2026-12-09 extra09
+- Pexels video 31461961 (Pexels License) — 2026-12-09 extra09
