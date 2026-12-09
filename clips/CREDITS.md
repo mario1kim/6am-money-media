@@ -135,3 +135,6 @@ Clips downloaded from Pexels (https://www.pexels.com/license/). Source pages:
 - Pexels video 36244091 (Pexels License) — 2026-12-10 extra0030
 - Pexels video 34737117 (Pexels License) — 2026-12-10 extra0030
 - Pexels video 35985450 (Pexels License) — 2026-12-10 extra0030
+- Pexels video 10218426 (Pexels License) — 2026-12-10 finance
+- Pexels video 1797020 (Pexels License) — 2026-12-10 finance
+- Pexels video 6590509 (Pexels License) — 2026-12-10 finance
