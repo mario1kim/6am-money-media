@@ -149,3 +149,7 @@ Clips downloaded from Pexels (https://www.pexels.com/license/). Source pages:
 - Pexels video 6950323 (Pexels License) — 2026-12-10 extra1540
 - Pexels video 38905689 (Pexels License) — 2026-12-10 extra1540
 - Pexels video 36302349 (Pexels License) — 2026-12-10 extra1540
+- Pexels video 5651774 (Pexels License) — 2026-12-10 ai(환율·금)
+- Pexels video 6590462 (Pexels License) — 2026-12-10 ai(환율·금)
+- Pexels video 10223447 (Pexels License) — 2026-12-10 ai(환율·금)
+- Pexels video 6326861 (Pexels License) — 2026-12-10 ai(환율·금)
