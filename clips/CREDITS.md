@@ -145,3 +145,7 @@ Clips downloaded from Pexels (https://www.pexels.com/license/). Source pages:
 - Pexels video 31383775 (Pexels License) — 2026-12-10 realestate
 - Pexels video 6221101 (Pexels License) — 2026-12-10 realestate
 - Pexels video 41271627 (Pexels License) — 2026-12-10 realestate
+- Pexels video 38771102 (Pexels License) — 2026-12-10 extra1540
+- Pexels video 6950323 (Pexels License) — 2026-12-10 extra1540
+- Pexels video 38905689 (Pexels License) — 2026-12-10 extra1540
+- Pexels video 36302349 (Pexels License) — 2026-12-10 extra1540
