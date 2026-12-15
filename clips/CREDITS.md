@@ -171,3 +171,6 @@ Clips downloaded from Pexels (https://www.pexels.com/license/). Source pages:
 
 ## 2026-12-16 extra0030 (Pexels)
 - 7579561, 35419124, 7579945, 29989204
+
+## 2026-12-16 finance (Pexels)
+- 34453037, 13808767, 39872700, 7553183
