@@ -6,7 +6,7 @@ f1.mp4 https://www.pexels.com/download/video/39676883/
 f2.mp4 https://www.pexels.com/download/video/38725029/
 f3.mp4 https://www.pexels.com/download/video/7066743/
 f4.mp4 https://www.pexels.com/download/video/5809540/
-m1.mp4 https://www.pexels.com/download/video/30975008/
+m1.mp4 https://www.pexels.com/download/video/35571586/
 m2.mp4 https://www.pexels.com/download/video/6754824/
-m3.mp4 https://www.pexels.com/download/video/7093245/
+m3.mp4 https://www.pexels.com/download/video/6754820/
 m4.mp4 https://www.pexels.com/download/video/2376984/
