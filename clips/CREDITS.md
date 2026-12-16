@@ -177,3 +177,6 @@ Clips downloaded from Pexels (https://www.pexels.com/license/). Source pages:
 
 ## 2026-12-16 extra09 (Pexels)
 - 37703851, 29344546, 30289541, 36536475
+
+## 2026-12-16 realestate (Pexels)
+- 4777947, 7651528, 15283457, 6100897
