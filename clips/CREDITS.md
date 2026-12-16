@@ -189,3 +189,6 @@ Clips downloaded from Pexels (https://www.pexels.com/license/). Source pages:
 
 ## 2026-12-16 extra21 (Pexels)
 - 7579572, 7450203, 7579942, 30767212
+
+## 2026-12-16 extra23 (Pexels)
+- 37898716, 19332991, 38103866, 854614
