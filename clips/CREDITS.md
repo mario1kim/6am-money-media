@@ -210,3 +210,6 @@ Clips downloaded from Pexels (https://www.pexels.com/license/). Source pages:
 
 ## 2026-12-17 ai(fx-gold) (Pexels)
 - 6700647, 7080901, 6693623, 30804767
+
+## 2026-12-17 extra21 (Pexels)
+- 7578645, 30289538, 4389377, 856219
