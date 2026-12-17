@@ -207,3 +207,6 @@ Clips downloaded from Pexels (https://www.pexels.com/license/). Source pages:
 
 ## 2026-12-17 extra1540 (Pexels)
 - 39068574, 39316223, 33916455, 36244308
+
+## 2026-12-17 ai(fx-gold) (Pexels)
+- 6700647, 7080901, 6693623, 30804767
