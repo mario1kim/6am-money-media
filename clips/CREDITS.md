@@ -245,3 +245,7 @@ Clips downloaded from Pexels (https://www.pexels.com/license/). Source pages:
 - Pexels video 2376982 https://www.pexels.com/video/2376982/ — 2026-12-23 extra0030
 - Pexels video 2818567 https://www.pexels.com/video/2818567/ — 2026-12-23 extra0030
 - Pexels video 33519189 https://www.pexels.com/video/33519189/ — 2026-12-23 extra0030
+- Pexels video 7380236 (https://www.pexels.com/video/7380236/) — 2026-12-23 finance f1, Pexels License
+- Pexels video 38725025 (https://www.pexels.com/video/38725025/) — 2026-12-23 finance f3, Pexels License
+- Pexels video 5838634 (https://www.pexels.com/video/5838634/) — 2026-12-23 finance f4, Pexels License
+- Pexels video 5827631 (https://www.pexels.com/video/5827631/) — 2026-12-23 finance f5, Pexels License
