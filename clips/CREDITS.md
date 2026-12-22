@@ -222,3 +222,7 @@ Clips downloaded from Pexels (https://www.pexels.com/license/). Source pages:
 
 ## 2026-12-18 finance (Pexels)
 - 6128683, 14003933, 855646, 5966258
+- Pexels video 31549031 https://www.pexels.com/video/31549031/ — 2026-12-22 realestate
+- Pexels video 19223713 https://www.pexels.com/video/19223713/ — 2026-12-22 realestate
+- Pexels video 9016839 https://www.pexels.com/video/9016839/ — 2026-12-22 realestate
+- Pexels video 35781562 https://www.pexels.com/video/35781562/ — 2026-12-22 realestate
