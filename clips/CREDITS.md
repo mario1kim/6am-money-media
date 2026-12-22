@@ -238,3 +238,6 @@ Clips downloaded from Pexels (https://www.pexels.com/license/). Source pages:
 - Pexels video 29828545 https://www.pexels.com/video/29828545/ — 2026-12-22 extra21
 - Pexels video 35445255 https://www.pexels.com/video/35445255/ — 2026-12-22 extra21
 - Pexels video 7580285 https://www.pexels.com/video/7580285/ — 2026-12-22 extra21
+- Pexels video 36934433 https://www.pexels.com/video/36934433/ — 2026-12-22 extra23
+- Pexels video 3856665 https://www.pexels.com/video/3856665/ — 2026-12-22 extra23
+- Pexels video 11422401 https://www.pexels.com/video/11422401/ — 2026-12-22 extra23
