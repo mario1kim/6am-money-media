@@ -226,3 +226,7 @@ Clips downloaded from Pexels (https://www.pexels.com/license/). Source pages:
 - Pexels video 19223713 https://www.pexels.com/video/19223713/ — 2026-12-22 realestate
 - Pexels video 9016839 https://www.pexels.com/video/9016839/ — 2026-12-22 realestate
 - Pexels video 35781562 https://www.pexels.com/video/35781562/ — 2026-12-22 realestate
+- Pexels video 38327009 https://www.pexels.com/video/38327009/ — 2026-12-22 extra1540
+- Pexels video 30070091 https://www.pexels.com/video/30070091/ — 2026-12-22 extra1540
+- Pexels video 9592431 https://www.pexels.com/video/9592431/ — 2026-12-22 extra1540
+- Pexels video 38387551 https://www.pexels.com/video/38387551/ — 2026-12-22 extra1540
