@@ -253,3 +253,6 @@ Clips downloaded from Pexels (https://www.pexels.com/license/). Source pages:
 - Pexels video 5716235 (https://www.pexels.com/video/5716235/) — 2026-12-23 extra09 k2, Pexels License
 - Pexels video 7580434 (https://www.pexels.com/video/7580434/) — 2026-12-23 extra09 k4, Pexels License
 - Pexels video 5726502 (https://www.pexels.com/video/5726502/) — 2026-12-23 extra09 k5, Pexels License
+- Pexels video 4569914 (https://www.pexels.com/video/4569914/) — 2026-12-23 realestate e2, Pexels License
+- Pexels video 33168376 (https://www.pexels.com/video/33168376/) — 2026-12-23 realestate e3, Pexels License
+- Pexels video 7817162 (https://www.pexels.com/video/7817162/) — 2026-12-23 realestate e4, Pexels License
