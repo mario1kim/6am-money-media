@@ -287,3 +287,6 @@ Clips downloaded from Pexels (https://www.pexels.com/license/). Source pages:
 - Pexels video 4684101 (https://www.pexels.com/video/4684101/) — 2026-12-24 ai(fx) x2, Pexels License
 - Pexels video 5928085 (https://www.pexels.com/video/5928085/) — 2026-12-24 ai(fx) x3, Pexels License
 - Pexels video 7423657 (https://www.pexels.com/video/7423657/) — 2026-12-24 ai(fx) x4, Pexels License
+- Pexels video 3270837 (https://www.pexels.com/video/3270837/) — 2026-12-24 extra21 b1, Pexels License
+- Pexels video 6747066 (https://www.pexels.com/video/6747066/) — 2026-12-24 extra21 b2, Pexels License
+- Pexels video 5914897 (https://www.pexels.com/video/5914897/) — 2026-12-24 extra21 b3, Pexels License
