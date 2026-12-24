@@ -280,3 +280,6 @@ Clips downloaded from Pexels (https://www.pexels.com/license/). Source pages:
 - Pexels video 33975762 (https://www.pexels.com/video/33975762/) — 2026-12-24 extra09 k2, Pexels License
 - Pexels video 8320971 (https://www.pexels.com/video/8320971/) — 2026-12-24 realestate e5(12/23 다운로드분), Pexels License
 - Pexels video 3196002 (https://www.pexels.com/video/3196002/) — 2026-12-24 realestate r3, Pexels License
+- Pexels video 8052408 (https://www.pexels.com/video/8052408/) — 2026-12-24 extra1540 c1, Pexels License
+- Pexels video 13801242 (https://www.pexels.com/video/13801242/) — 2026-12-24 extra1540 c2, Pexels License
+- Pexels video 3206304 (https://www.pexels.com/video/3206304/) — 2026-12-24 extra1540 c3, Pexels License
