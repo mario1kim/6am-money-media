@@ -278,3 +278,5 @@ Clips downloaded from Pexels (https://www.pexels.com/license/). Source pages:
 - Pexels video 12122310 (https://www.pexels.com/video/12122310/) — 2026-12-24 finance g3, Pexels License
 - Pexels video 1860079 (https://www.pexels.com/video/1860079/) — 2026-12-24 extra09 k1, Pexels License
 - Pexels video 33975762 (https://www.pexels.com/video/33975762/) — 2026-12-24 extra09 k2, Pexels License
+- Pexels video 8320971 (https://www.pexels.com/video/8320971/) — 2026-12-24 realestate e5(12/23 다운로드분), Pexels License
+- Pexels video 3196002 (https://www.pexels.com/video/3196002/) — 2026-12-24 realestate r3, Pexels License
