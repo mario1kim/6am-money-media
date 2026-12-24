@@ -228,3 +228,5 @@
 - 2026-12-24 extra0030 p4 pexels 7065827
 - 2026-12-24 finance g2 pexels 7076548
 - 2026-12-24 finance g3 pexels 12122310
+- 2026-12-24 extra09 k1 pexels 1860079
+- 2026-12-24 extra09 k2 pexels 33975762
