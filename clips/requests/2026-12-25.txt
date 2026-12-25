@@ -21,3 +21,7 @@ k1.mp4 https://www.pexels.com/download/video/5620687/
 k2.mp4 https://www.pexels.com/download/video/4816680/
 k3.mp4 https://www.pexels.com/download/video/10696739/
 k4.mp4 https://www.pexels.com/download/video/16216592/
+s1.mp4 https://www.pexels.com/download/video/6527129/
+s2.mp4 https://www.pexels.com/download/video/35553767/
+s3.mp4 https://www.pexels.com/download/video/35089134/
+s4.mp4 https://www.pexels.com/download/video/15117440/
