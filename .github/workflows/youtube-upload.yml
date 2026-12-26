@@ -1,0 +1,40 @@
+name: YouTube Shorts upload
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: "Path of the mp4 on the media branch"
+        required: true
+      title:
+        required: true
+      description:
+        required: false
+        default: ""
+      tags:
+        description: "Comma separated"
+        required: false
+        default: ""
+      privacy:
+        required: false
+        default: "public"
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: media
+          path: media
+      - run: pip install google-api-python-client google-auth
+      - name: Upload
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          VIDEO: media/${{ inputs.video }}
+          TITLE: ${{ inputs.title }}
+          DESCRIPTION: ${{ inputs.description }}
+          TAGS: ${{ inputs.tags }}
+          PRIVACY: ${{ inputs.privacy }}
+        run: python scripts/yt_upload.py
