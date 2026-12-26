@@ -314,3 +314,4 @@ Clips downloaded from Pexels (https://www.pexels.com/license/). Source pages:
 - 2026-12-26 extra0030: Pexels videos 29188207, 29188217 (Pexels License)
 - 2026-12-26 finance: Pexels videos 3586015, 10967335, 5914940, 6217454 (Pexels License)
 - 2026-12-26 realestate: Pexels videos 40911243, 6595762, 13201510 (Pexels License)
+- 2026-12-26 yt13: Pexels videos 6595374, 6618332, 36375968, 6618037 (Pexels License)
