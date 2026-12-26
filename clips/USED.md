@@ -270,3 +270,4 @@
 - 2026-12-26 yt13: y2 6595374, y6 6618332, y7 36375968, y8 6618037 (Pexels); y1 35908013, y3 30281178, y4 13378859, y5 35907902 download failed, unused
 - 2026-12-26 yt19: z2 8799885, z3 4468754, z4 6450803, z5 32386569 (Pexels); z1 5137847 download failed, unused
 - 2026-12-27 ig06: w1 4911815, w2 9654558, w4 5843804, w5 3585841 (Pexels); w3 27278209 fetched, unused
+- 2026-12-27 ig08: v1 3326264, v2 6120136 (Pexels); v3-v6 fetched by mistake (already used IDs), not used
