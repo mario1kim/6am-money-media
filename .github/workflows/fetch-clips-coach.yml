@@ -31,8 +31,9 @@ jobs:
               case "$name" in *[!A-Za-z0-9._-]*) echo "bad name $name"; continue;; esac
               [ -f "clips/$day/$name" ] && continue
               curl -fsSL -A "Mozilla/5.0" --max-filesize 120000000 -o "clips/$day/$name.src" "$url" || { echo "FAILED $name $url"; continue; }
-              # shrink to 720x1280-ish so the repo stays small
-              ffmpeg -nostdin -loglevel error -y -i "clips/$day/$name.src" -t 20 -an -vf "scale=720:1280:force_original_aspect_ratio=increase,crop=720:1280" -c:v libx264 -crf 23 -preset veryfast "clips/$day/$name" && rm "clips/$day/$name.src" || echo "ffmpeg failed for $name, keeping .src"
+              # shrink to 720x1280-ish so the repo stays small; requests named hd-* keep 1080x1920
+              case "$day" in hd-*) W=1080; H=1920;; *) W=720; H=1280;; esac
+              ffmpeg -nostdin -loglevel error -y -i "clips/$day/$name.src" -t 14 -an -vf "scale=$W:$H:force_original_aspect_ratio=increase,crop=$W:$H" -c:v libx264 -crf 21 -preset veryfast "clips/$day/$name" && rm "clips/$day/$name.src" || echo "ffmpeg failed for $name, keeping .src"
             done < "$req"
           done
       - name: Commit
