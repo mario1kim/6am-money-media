@@ -40,3 +40,8 @@ g2.mp4 https://www.pexels.com/download/video/14603998/
 g3.mp4 https://www.pexels.com/download/video/12118343/
 g4.mp4 https://www.pexels.com/download/video/14114362/
 g5.mp4 https://www.pexels.com/download/video/28501095/
+f1.mp4 https://www.pexels.com/download/video/35296799/
+f2.mp4 https://www.pexels.com/download/video/6700011/
+f3.mp4 https://www.pexels.com/download/video/6326935/
+f4.mp4 https://www.pexels.com/download/video/855388/
+f5.mp4 https://www.pexels.com/download/video/6700646/
