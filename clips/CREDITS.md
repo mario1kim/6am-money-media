@@ -338,3 +338,6 @@ Clips downloaded from Pexels (https://www.pexels.com/license/). Source pages:
 - 2026-12-27 k3: https://www.pexels.com/video/30880491/ (Pexels License)
 - 2026-12-27 k4: https://www.pexels.com/video/6057470/ (Pexels License)
 - 2026-12-27 k5: https://www.pexels.com/video/14875803/ (Pexels License)
+- 2026-12-27 c1: https://www.pexels.com/video/6618019/ (Pexels License)
+- 2026-12-27 c4: https://www.pexels.com/video/2226482/ (Pexels License)
+- 2026-12-27 c5: https://www.pexels.com/video/30899480/ (Pexels License)
