@@ -334,3 +334,7 @@ Clips downloaded from Pexels (https://www.pexels.com/license/). Source pages:
 - 2026-12-27 r3: https://www.pexels.com/video/8960456/ (Pexels License)
 - 2026-12-27 r4: https://www.pexels.com/video/7205586/ (Pexels License)
 - 2026-12-27 r5: https://www.pexels.com/video/7646757/ (Pexels License)
+- 2026-12-27 k1: https://www.pexels.com/video/4378032/ (Pexels License)
+- 2026-12-27 k3: https://www.pexels.com/video/30880491/ (Pexels License)
+- 2026-12-27 k4: https://www.pexels.com/video/6057470/ (Pexels License)
+- 2026-12-27 k5: https://www.pexels.com/video/14875803/ (Pexels License)
