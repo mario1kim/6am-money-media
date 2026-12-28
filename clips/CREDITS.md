@@ -351,3 +351,4 @@ Clips downloaded from Pexels (https://www.pexels.com/license/). Source pages:
 - 2026-12-28 ig09: Pexels 35419125, 5408798, 4309734 (Pexels License)
 - 2026-12-28 yt09: Pexels 7579667, 8369973, 31148478, 11792115 (Pexels License)
 - 2026-12-28 ig12: Pexels 11927172, 855271, 13094722, 3689303 (Pexels License)
+- 2026-12-28 ig13: Pexels 6854091, 9952173, 32128663, 1649831 (Pexels License)
