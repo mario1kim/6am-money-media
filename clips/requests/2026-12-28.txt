@@ -45,3 +45,6 @@ x3.mp4 https://www.pexels.com/download/video/8348732/
 x4.mp4 https://www.pexels.com/download/video/7947514/
 x5.mp4 https://www.pexels.com/download/video/7578620/
 x6.mp4 https://www.pexels.com/download/video/32005879/
+y1.mp4 https://www.pexels.com/download/video/5077164/
+y2.mp4 https://www.pexels.com/download/video/1741279/
+y3.mp4 https://www.pexels.com/download/video/855235/
