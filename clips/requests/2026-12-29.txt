@@ -26,3 +26,10 @@ r4.mp4 https://www.pexels.com/download/video/11395721/
 s1.mp4 https://www.pexels.com/download/video/6947032/
 s2.mp4 https://www.pexels.com/download/video/12633588/
 s3.mp4 https://www.pexels.com/download/video/40718710/
+b1.mp4 https://www.pexels.com/download/video/8852384/
+b2.mp4 https://www.pexels.com/download/video/9574014/
+b3.mp4 https://www.pexels.com/download/video/7705427/
+b4.mp4 https://www.pexels.com/download/video/38346490/
+b5.mp4 https://www.pexels.com/download/video/3195706/
+b6.mp4 https://www.pexels.com/download/video/5883929/
+b7.mp4 https://www.pexels.com/download/video/8091893/
