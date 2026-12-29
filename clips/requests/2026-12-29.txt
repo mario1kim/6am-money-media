@@ -23,3 +23,6 @@ r1.mp4 https://www.pexels.com/download/video/36337113/
 r2.mp4 https://www.pexels.com/download/video/19970916/
 r3.mp4 https://www.pexels.com/download/video/5112146/
 r4.mp4 https://www.pexels.com/download/video/11395721/
+s1.mp4 https://www.pexels.com/download/video/6947032/
+s2.mp4 https://www.pexels.com/download/video/12633588/
+s3.mp4 https://www.pexels.com/download/video/40718710/
