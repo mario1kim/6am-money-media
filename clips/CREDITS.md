@@ -365,3 +365,4 @@ Clips downloaded from Pexels (https://www.pexels.com/license/). Source pages:
 - 2026-12-29 ig12: Pexels 36337113, 19970916 (Pexels License)
 - 2026-12-29 yt13: Pexels 12894337, 5741496 (Pexels License)
 - 2026-12-29 ig15: Pexels 6947032, 12633588, 40718710 (Pexels License)
+- 2026-12-29 ig17: Pexels 9574014, 8852384, 5883929, 38346490 (Pexels License)
