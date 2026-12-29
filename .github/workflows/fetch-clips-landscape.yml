@@ -1,0 +1,44 @@
+name: fetch-clips-landscape
+on:
+  push:
+    branches: ['claude/project-thread-4subzn']
+    paths: ['longform/requests/*.txt']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: claude/project-thread-4subzn
+      - name: Install ffmpeg
+        run: command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - name: Download requested Pexels clips
+        run: |
+          set -e
+          for req in longform/requests/*.txt; do
+            day=$(basename "$req" .txt)
+            mkdir -p "longform/clips/$day"
+            while read -r name url; do
+              [ -z "$name" ] && continue
+              case "$url" in
+                https://videos.pexels.com/*) ;;
+                https://www.pexels.com/download/video/*) echo "$url" | grep -Eq '^https://www\.pexels\.com/download/video/[0-9]+/?$' || { echo "skip $url"; continue; } ;;
+                *) echo "skip $url"; continue;;
+              esac
+              case "$name" in *[!A-Za-z0-9._-]*) echo "bad name $name"; continue;; esac
+              [ -f "longform/clips/$day/$name" ] && continue
+              curl -fsSL -A "Mozilla/5.0" --max-filesize 120000000 -o "longform/clips/$day/$name.src" "$url" || { echo "FAILED $name $url"; continue; }
+              # shrink to 1920x1080 so the repo stays small
+              ffmpeg -nostdin -loglevel error -y -i "longform/clips/$day/$name.src" -t 16 -an -vf "scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080" -c:v libx264 -crf 23 -preset veryfast "longform/clips/$day/$name" && rm "longform/clips/$day/$name.src" || echo "ffmpeg failed for $name, keeping .src"
+            done < "$req"
+          done
+      - name: Commit
+        run: |
+          git config user.name "6AM MONEY bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add longform
+          git diff --cached --quiet || git commit -m "Add requested clips"
+          git pull --rebase origin claude/project-thread-4subzn && git push origin HEAD:claude/project-thread-4subzn
