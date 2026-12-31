@@ -16,3 +16,8 @@ r2.mp4 https://www.pexels.com/download/video/7817154/
 r3.mp4 https://www.pexels.com/download/video/8293116/
 r4.mp4 https://www.pexels.com/download/video/8815383/
 r5.mp4 https://www.pexels.com/download/video/3121138/
+s1.mp4 https://www.pexels.com/download/video/5121743/
+s2.mp4 https://www.pexels.com/download/video/5121753/
+s3.mp4 https://www.pexels.com/download/video/35562080/
+s4.mp4 https://www.pexels.com/download/video/10451891/
+s5.mp4 https://www.pexels.com/download/video/5121742/
