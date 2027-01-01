@@ -1,6 +1,3 @@
-y1.mp4 https://www.pexels.com/download/video/30522935/
-y2.mp4 https://www.pexels.com/download/video/6595364/
-y3.mp4 https://www.pexels.com/download/video/29967080/
-y4.mp4 https://www.pexels.com/download/video/30524232/
-y5.mp4 https://www.pexels.com/download/video/1085656/
-y6.mp4 https://www.pexels.com/download/video/30070091/
+z1.mp4 https://www.pexels.com/download/video/9211525/
+z2.mp4 https://www.pexels.com/download/video/8344324/
+z3.mp4 https://www.pexels.com/download/video/10391541/
