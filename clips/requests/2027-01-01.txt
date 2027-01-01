@@ -13,3 +13,8 @@ w2.mp4 https://www.pexels.com/download/video/5828442/
 w3.mp4 https://www.pexels.com/download/video/29576552/
 w4.mp4 https://www.pexels.com/download/video/5828436/
 w5.mp4 https://www.pexels.com/download/video/4092536/
+r1.mp4 https://www.pexels.com/download/video/29835054/
+r2.mp4 https://www.pexels.com/download/video/30378102/
+r3.mp4 https://www.pexels.com/download/video/4693419/
+r4.mp4 https://www.pexels.com/download/video/32192482/
+r5.mp4 https://www.pexels.com/download/video/4400217/
