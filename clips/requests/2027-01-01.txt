@@ -33,3 +33,7 @@ q2.mp4 https://www.pexels.com/download/video/31776600/
 q3.mp4 https://www.pexels.com/download/video/13876734/
 q4.mp4 https://www.pexels.com/download/video/29726099/
 q5.mp4 https://www.pexels.com/download/video/9207809/
+s1.mp4 https://www.pexels.com/download/video/7034348/
+s2.mp4 https://www.pexels.com/download/video/5571638/
+s3.mp4 https://www.pexels.com/download/video/6266426/
+s4.mp4 https://www.pexels.com/download/video/35886692/
