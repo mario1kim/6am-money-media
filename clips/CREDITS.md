@@ -403,3 +403,4 @@ Clips downloaded from Pexels (https://www.pexels.com/license/). Source pages:
 - 2027-01-02 ig09: Pexels 5828438, 17379882, 5827634, 34579100 (Pexels License)
 - 2027-01-02 ig12: Pexels 11818191, 7348052, 4879381, 9432010 (Pexels License)
 - 2027-01-02 ig13: Pexels 3864111, 9211525, 40304894, 38854045 (Pexels License)
+- 2027-01-02 ig15: Pexels 5638142, 7918429, 6392156, 7918424 (Pexels License)
