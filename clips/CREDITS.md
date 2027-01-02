@@ -406,3 +406,4 @@ Clips downloaded from Pexels (https://www.pexels.com/license/). Source pages:
 - 2027-01-02 ig15: Pexels 5638142, 7918429, 6392156, 7918424 (Pexels License)
 - 2027-01-02 ig17: Pexels 14604000, 39259741, 4879375 (Pexels License)
 - 2027-01-02 ig18: Pexels 32386615, 32386627, 9573741 (Pexels License)
+- 2027-01-02 ig21: Pexels 7579570, 34128900, 40541834, 7262259, 9588294 (Pexels License)
